@@ -1,4 +1,4 @@
-def p():
+tokendef p():
   input("-- [EXE] --")
 
 def show(pages):
